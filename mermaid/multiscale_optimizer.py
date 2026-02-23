@@ -2906,7 +2906,6 @@ class SingleScaleRegistrationOptimizer(ImageRegistrationOptimizer):
                 self.scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
                     self.optimizer_instance,
                     "min",
-                    verbose=self.scheduler_verbose,
                     factor=self.scheduler_factor,
                     patience=self.scheduler_patience,
                 )
